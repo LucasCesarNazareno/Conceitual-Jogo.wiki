@@ -1,10 +1,10 @@
 # Mecânica do Jogo
 
-O jogador controla Falkor e tem que voar até o castelo da Imperatriz Criança desviando dos meteoros. O personagem tem 3 vidas e perde uma sempre que for atingido por um meteoro. 
+O jogador controla Falkor e tem que voar até o castelo da Imperatriz Criança, desviando dos meteoros. O personagem tem 3 vidas e perde uma sempre que for atingido por um meteoro. 
 
-Se perder todas as vidas, vão exibir os créditos e depois voltar pro menu. Se chegar perto o suficiente do castelo, vai começar uma cutscene dele chegando no castelo.
+Se perder todas as vidas, os créditos serão exibidos e depois o jogador voltará para o menu. Se chegar perto o suficiente do castelo, vai começar uma cutscene dele chegando ao castelo.
 
- Depois disso, o jogador controla Atreyu, que tem que entrar no castelo e abrir uma porta pra encontrar a Imperatriz Criança.
+ Depois disso, o jogador controla Atreyu, que tem que entrar no castelo e abrir uma porta para encontrar a Imperatriz Criança.
 
  Depois disso, vai passar os créditos finais.
 
@@ -14,9 +14,9 @@ Se perder todas as vidas, vão exibir os créditos e depois voltar pro menu. Se 
 
 - Colisões: Vai detectar a colisão entre o Falkor e os meteoros quando ele for atingido, o que fará o jogador perder uma vida.
 
-- Físicas: Será usada pra controlar o movimento dos meteoros.
+- Físicas: Será usada para controlar o movimento dos meteoros.
 
-- Junções: Usaremos pra conectar e abrir a porta da sala da princesa.
+- Junções: Usaremos para conectar e abrir a porta da sala da princesa.
 
 - Raycast: Vai detectar quando o jogador chegar perto o suficiente do castelo para iniciar a cutscene.
 
