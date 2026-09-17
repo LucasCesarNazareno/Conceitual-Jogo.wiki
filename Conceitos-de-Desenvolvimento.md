@@ -1,43 +1,26 @@
-4. Conceitos de desenvolvimento
+# Interação com teclado
 
-Essa é provavelmente a parte mais importante da Wiki, porque o professor explicitamente exigiu os conceitos.
+O jogador utiliza o teclado para controlar Falkor durante a cena jogável, e o protagonista nas outras cenas. O mouse também é utilizado para interagir com os elementos do menu.
 
-Façam uma seção para cada um:
+## Colisões
 
-4.1 Interação via teclado e/ou mouse
+Os meteoros, os chãos e as paredes possuem colisores, ela é detectada pelo rigidbody, e quando o falkor bater em algum dos meteoros ele vai sumir e perder uma vida
 
-Explicar como o jogador interage com o jogo.
-
-Exemplo:
-
-O jogador utiliza o teclado para controlar Falkor durante a cena jogável. O mouse também é utilizado para interagir com os elementos do menu.
-
-4.2 Colisões
-
-Explicar:
-
-Quais objetos possuem colisores;
-Como a colisão é detectada;
-O que acontece quando Falkor bate em um meteoro.
-4.3 Físicas
-
-Explicar:
+## Físicas
 
 Onde vocês utilizaram Rigidbody;
 Como a física interfere no comportamento dos objetos.
-4.4 Junções
 
-Explicar:
+## Junções
 
-Qual objeto utiliza Joint;
+A porta do castelo vai utilizar joint para abrir ela.
+
 Qual tipo de Joint foi utilizado;
 Para que ele serve no jogo.
 
 Aqui é importante colocar uma imagem da Unity mostrando o objeto e o componente, se possível.
 
-4.5 Raycast
-
-Explicar:
+## Raycast
 
 De onde o Raycast é lançado;
 O que ele detecta;
@@ -45,9 +28,8 @@ Para que ele é utilizado.
 
 Também é bom colocar uma imagem do Inspector ou do código responsável.
 
-4.6 Iluminação
+## Iluminação
 
-Explicar:
 
 Quais luzes foram utilizadas;
 Onde estão;
@@ -55,9 +37,7 @@ Qual função possuem na cena.
 
 Podem colocar uma captura da cena mostrando a iluminação.
 
-4.7 Orientação a Objetos
-
-Explicar:
+## Orientação a Objetos
 
 Quais scripts/classes foram criados;
 Qual responsabilidade cada um possui.
