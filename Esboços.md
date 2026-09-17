@@ -4,7 +4,8 @@ Os esboços foram utilizados para planejar a organização das cenas e dos princ
 
 
 ### Cena 1
-<img width="722" height="943" alt="WhatsApp Image 2026-09-03 at 17 42 38" src="https://github.com/user-attachments/assets/fde69f98-328f-4046-96ba-722152fa2df3" />
+<img width="943" height="722" alt="WhatsApp Image 2026-09-03 at 17 42 38" src="https://github.com/user-attachments/assets/eeaf2c9d-c7b9-4b55-bedb-d21bbb0bc029" />
+
 
 - Cena 1: Cutscene do menino conversando com o lobo, que dá o contexto da história do filme, explicando a situação de Fantasia e o objetivo do Atreyu. No final da cutscene, o lobo pula no menino e a cena corta, já começando a próxima cena.
 
